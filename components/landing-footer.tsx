@@ -15,9 +15,9 @@ export const LandingFooter = () => {
               height={50}
               alt="logo"
             />
-            <h2 className="text-xl font-bold">MatrixAI</h2>
+            <h2 className="text-xl font-bold">NextGen</h2>
           </aside>
-          <p>Contact us: info@matrixai.com</p>
+          <p>Contact us: info@NextGen.com</p>
         </div>
         <div>
           <div className="flex justify-center sm:justify-start space-x-6 py-2">
@@ -33,16 +33,16 @@ export const LandingFooter = () => {
               className="hover:text-pink-500">
                 <FaInstagram size={22}/>
             </Link>
-            <Link href="https://www.linkedin.com/in/jeffjiang13"
+            {/* <Link href="https://www.linkedin.com/in/michael7910"
               className="hover:text-blue-500">
               <FaLinkedinIn size={22}/>
-            </Link>
-            <Link href="https://github.com/jeffjiang13"
+            </Link> */}
+            <Link href="https://github.com/michael7910"
               className="hover:text-gray-500">
               <FaGithub size={22}/>
             </Link>
           </div>
-          <p className="text-center sm:text-left">&copy; {new Date().getFullYear()} MatrixAI. All rights reserved.</p>
+          <p className="text-center sm:text-left">&copy; {new Date().getFullYear()} NextGen. All rights reserved.</p>
         </div>
       </div>
     </footer>
